@@ -2,11 +2,11 @@
 #!desc=京东比价，显示半年左右历史价格浮点，点击详情查看
 #!homepage=https://www.cyue.top
 #!author=Chenyue
-#!icon=https://raw.githubusercontent.com/ChenYueC/MyLoonPlugIn/refs/heads/master/img/jd.png
+#!icon=https://raw.githubusercontent.com/ChenYueC/rule_script/LoonPlugIn/img/jd.png
 
  [Script]
  # 京东比价
- http-response ^https:\/\/in.m.jd.com\/product\/graphext\/(.*)$ script-path=https://raw.githubusercontent.com/ChenYueC/MyLoonPlugIn/master/Js/jdPriceVariation/jd_PriceVariation.js, requires-body=true, timeout=10, tag=京东比价
+ http-response ^https:\/\/in.m.jd.com\/product\/graphext\/(.*)$ script-path=https://raw.githubusercontent.com/ChenYueC/rule_script/LoonPlugIn/Js/jdPriceVariation/jd_PriceVariation.js, requires-body=true, timeout=10, tag=京东比价
 
  [MITM]
  hostname = in.m.jd.com

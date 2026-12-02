@@ -6,12 +6,12 @@
 
 #!author=ChenYue
 
-#!icon=https://raw.githubusercontent.com/ChenYueC/MyLoonPlugIn/refs/heads/master/img/snailSleep.png
+#!icon=https://raw.githubusercontent.com/ChenYueC/rule_script/LoonPlugIn/img/snailSleep.png
 
 
 [Script]
 #！蜗牛睡眠
-http-response ^https?:\/\/snailsleep.net\/snail\/v\d\/profile\/get.+ script-path=https://raw.githubusercontent.com/ChenYueC/MyLoonPlugIn/master/Js/snailSleep/snailSleep.js, requires-body=true, timeout=10, tag=蜗牛睡眠解锁会员
+http-response ^https?:\/\/snailsleep.net\/snail\/v\d\/profile\/get.+ script-path=https://raw.githubusercontent.com/ChenYueC/rule_script/LoonPlugIn/Js/snailSleep/snailSleep.js, requires-body=true, timeout=10, tag=蜗牛睡眠解锁会员
 
 [MITM]
 hostname = snailsleep.net
